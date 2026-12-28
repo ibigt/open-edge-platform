@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.import_linter_cache
+
+# Virtual environments
+.venv
+
+# Other files and folders
+.gradio
+TODO*
+
+data/
+**/openapi.json
+.idea
+.DS_Store
+logs/
+
+!app/services/sam/mobile_sam.encoder.xml
+!app/services/sam/mobile_sam.encoder.bin

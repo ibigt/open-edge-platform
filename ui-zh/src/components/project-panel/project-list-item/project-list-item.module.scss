@@ -1,0 +1,31 @@
+.projectListItem {
+    padding: var(--spectrum-global-dimension-size-100);
+
+    &:hover,
+    &:has([aria-expanded='true']) {
+        background-color: var(--spectrum-global-color-gray-100);
+    }
+}
+
+.projectListItemName {
+    min-width: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.projectListItemName ~ * {
+    flex-shrink: 0;
+    white-space: nowrap;
+}
+
+.itemTag {
+    font-size: var(--spectrum-global-dimension-size-130);
+    padding: var(--spectrum-global-dimension-size-25) !important;
+
+    span {
+        padding-inline-start: var(--spectrum-global-dimension-size-10) !important;
+        padding-inline-end: var(--spectrum-global-dimension-size-10) !important;
+        text-align: center;
+    }
+}

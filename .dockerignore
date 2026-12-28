@@ -1,0 +1,8 @@
+**
+!app/application/VERSION
+!app/application/backend/app/**
+!app/library/src/**
+!app/application/ui/dist/**
+!app/application/docker/entrypoint.sh
+**/__pycache__
+!app/runtime/**

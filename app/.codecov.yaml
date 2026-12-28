@@ -1,0 +1,4 @@
+ignore:
+  - "library/**/__init__.py"
+  - "library/src/getitune/recipe"
+  - "library/src/getitune/tools"

@@ -1,0 +1,9 @@
+capabilities:
+  tiling: false
+  xai: true # by default, all models support XAI features (unless specified otherwise)
+
+support_status: active
+
+hyperparameters:
+  training:
+    max_epochs: 100

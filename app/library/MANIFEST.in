@@ -1,0 +1,10 @@
+recursive-include src/getitune *.patch
+recursive-include src/getitune *.pyx
+recursive-include src/getitune *.yaml
+recursive-include src/getitune *.json
+recursive-include src/getitune requirements.txt
+recursive-include src/getitune README.md
+recursive-include src/getitune LICENSE
+recursive-exclude src/getitune *.c
+graft tests
+global-exclude *.py[cod]

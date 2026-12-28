@@ -1,0 +1,20 @@
+id: image-classification-vit-tiny
+name: ViT-Tiny
+
+pretrained_weights:
+  source: direct_link
+  url: https://storage.googleapis.com/vit_models/augreg/Ti_16-i21k-300ep-lr_0.001-aug_none-wd_0.03-do_0.0-sd_0.0--imagenet2012-steps_20k-lr_0.03-res_224.npz
+  sha_sum: 0c5c4818ecf1049ae34194223c908172a2967334bab6d86670351b59d608b5dd
+
+description: "ViT-Tiny (Vision Transformer) is a lightweight transformer-based model for image classification. It uses a standard ViT architecture with Google Brain pretrained weights (ImageNet-21k pre-training, ImageNet-1k fine-tuning). ViT-Tiny is the smallest variant, optimized for speed and efficiency while maintaining competitive performance on image classification tasks."
+stats:
+  gigaflops: 1.26
+  trainable_parameters: 5.2
+  benchmark_metrics:
+    imagenet_top1_accuracy: 72.2
+    imagenet_top5_accuracy: 91.1
+
+hyperparameters:
+  training:
+    learning_rate: 0.0001
+    weight_decay: 0.05

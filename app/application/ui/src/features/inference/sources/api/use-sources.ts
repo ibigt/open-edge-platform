@@ -1,0 +1,17 @@
+// Copyright (C) 2025-2026 Intel Corporation
+// SPDX-License-Identifier: Apache-2.0
+
+import { $api } from '@/api';
+import { usePrefetchQuery, useSuspenseQuery } from '@tanstack/react-query';
+
+const sourcesQueryOptions = () => {
+    return $api.queryOptions('get', '/api/sources');
+};
+
+export const usePrefetchSourcesQuery = () => {
+    usePrefetchQuery(sourcesQueryOptions());
+};
+
+export const useSourcesQuery = () => {
+    return useSuspenseQuery(sourcesQueryOptions());
+};

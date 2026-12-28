@@ -1,0 +1,23 @@
+name: geti
+services:
+  geti:
+    image: local/geti:3.2.0-gb10
+    restart: unless-stopped
+    init: true
+    gpus: all
+    shm_size: 8gb
+    ports:
+      - "127.0.0.1:7860:7860"
+    volumes:
+      - ./data:/application/data
+      - ./logs:/application/logs
+    healthcheck:
+      test: ["CMD", "curl", "-kfsS", "https://127.0.0.1:7860/api/system/info"]
+      interval: 30s
+      timeout: 10s
+      start_period: 90s
+      retries: 3
+    logging:
+      options:
+        max-size: "20m"
+        max-file: "3"
